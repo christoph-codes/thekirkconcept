@@ -5,7 +5,7 @@ import styles from './NavLink.module.scss';
 const NavLink = ({ href, className, children, ...rest }) => {
 	const router = useRouter();
 	return (
-		<Link href={href} passHref>
+		<Link legacyBehavior href={href} passHref>
 			<a
 				className={`${styles.NavLink} ${className ? className : ''} ${
 					router.pathname === href ? styles.active : ''

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Head from 'next/head';
 import { Row, Col } from 'react-bootstrap';
-import Tilt from 'react-tilt';
+import { Tilt } from 'react-tilt';
 import Section from '../../components/Section';
 import SubHero from '../../components/SubHero';
 import Page from '../../templates/Page';
@@ -31,7 +31,7 @@ const WebsiteDevelopment = () => {
 			<Section className="text-center">
 				<h2 className="fs-md font-weight-bold">Launching your first website?</h2>
 				<p>Get a custom one-page site built for you with $0 upfront.</p>
-				<Link href="/services/website-launch">
+				<Link legacyBehavior href="/services/website-launch">
 					<a className="link">Explore TKC Launch</a>
 				</Link>
 			</Section>

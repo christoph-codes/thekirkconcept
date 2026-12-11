@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { Col, Row } from 'react-bootstrap';
-import Tilt from 'react-tilt';
+import { Tilt } from 'react-tilt';
 import Page from '../Page';
 import Section from '../../components/Section';
 import SubHero from '../../components/SubHero';
@@ -142,7 +142,7 @@ const CaseStudy = ({ caseStudy, ...rest }) => {
 					</Col>
 				</Row>
 				{caseStudy.website.created && (
-					<Link href={caseStudy.website.url}>
+					<Link legacyBehavior href={caseStudy.website.url}>
 						<a target="_blank">
 							<Button className="mt-50">Visit Website</Button>
 						</a>

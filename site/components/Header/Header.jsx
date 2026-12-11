@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
+import Image from 'next/legacy/image';
 import { useEffect, useState } from 'react';
 import { AiOutlineMenu, AiOutlineCloseCircle } from 'react-icons/ai';
 import NavLink from '../NavLink';
@@ -90,7 +90,7 @@ const Header = ({ props }) => {
 			<header
 				className={`${styles.Header} position-absolute p-10 px-30 d-flex`}
 			>
-				<Link href="/">
+				<Link legacyBehavior href="/">
 					<a>
 						<Image
 							src="/logo_primary.svg"
@@ -136,7 +136,7 @@ const Header = ({ props }) => {
 					})}
 
 					<li className="text-white font-weight-bold">
-						<Link href="/get-started">
+						<Link legacyBehavior href="/get-started">
 							<a
 								className={`${styles.headerButton} bg-primary rounded-pill px-25 py-10 text-gray-dark font-bold`}
 							>
@@ -208,7 +208,7 @@ const Header = ({ props }) => {
 						);
 					})}
 					<li>
-						<Link
+						<Link legacyBehavior
 							onClick={() => setIsNavOpen(!isNavOpen)}
 							href="/get-started"
 						>

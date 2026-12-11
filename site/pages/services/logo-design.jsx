@@ -1,5 +1,5 @@
 import Head from 'next/head';
-import Image from 'next/image';
+import Image from 'next/legacy/image';
 import { Row, Col, Container } from 'react-bootstrap';
 import Page from '../../templates/Page';
 import Section from '../../components/Section';

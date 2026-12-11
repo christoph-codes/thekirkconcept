@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 const NotificationBar = ({ children, url }) => {
 	return (
-		<Link href={url}>
+		<Link legacyBehavior href={url}>
 			<a>
 				<div className='bg-gray-light py-2 text-center'>
 					<p>{children}</p>

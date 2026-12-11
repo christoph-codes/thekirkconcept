@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Row, Col } from 'react-bootstrap';
-import Tilt from 'react-tilt';
+import { Tilt } from 'react-tilt';
 import Section from '../../components/Section';
 import SubHero from '../../components/SubHero';
 import Page from '../../templates/Page';
@@ -36,7 +36,7 @@ const WhatWeDo = () => {
 			<Section className="text-center">
 				<h2 className="fs-md font-weight-bold">Launching your first website?</h2>
 				<p>Get a custom one-page site built for you with $0 upfront.</p>
-				<Link href="/services/website-launch">
+				<Link legacyBehavior href="/services/website-launch">
 					<a className="link">Explore TKC Launch</a>
 				</Link>
 			</Section>
@@ -54,7 +54,7 @@ const WhatWeDo = () => {
 							<li>Logo Design</li>
 							<li>Brand Identity</li>
 						</ul>
-						<Link href="/services/branding">
+						<Link legacyBehavior href="/services/branding">
 							<a className="link">Learn More</a>
 						</Link>
 					</Card>
@@ -72,7 +72,7 @@ const WhatWeDo = () => {
 							<li>User Friendly</li>
 							<li>High Performance</li>
 						</ul>
-						<Link href="/services/website-development">
+						<Link legacyBehavior href="/services/website-development">
 							<a className="link">Learn More</a>
 						</Link>
 					</Card>
@@ -90,7 +90,7 @@ const WhatWeDo = () => {
 							<li>Scalable Platforms</li>
 							<li>Testing & Quality Assurance</li>
 						</ul>
-						<Link href="/services/software-development">
+						<Link legacyBehavior href="/services/software-development">
 							<a className="link">Learn More</a>
 						</Link>
 					</Card>
@@ -113,7 +113,7 @@ const WhatWeDo = () => {
 							<li>Color Palette</li>
 							<li>Imagery</li>
 						</ul>
-						<Link href="/services/logo-design">
+						<Link legacyBehavior href="/services/logo-design">
 							<a className="link">Learn More</a>
 						</Link>
 					</Card>
@@ -131,7 +131,7 @@ const WhatWeDo = () => {
 							<li>Content Enhancements</li>
 							<li>Functionality Assessment</li>
 						</ul>
-						<Link href="/services/consulting">
+						<Link legacyBehavior href="/services/consulting">
 							<a className="link">Learn More</a>
 						</Link>
 					</Card>
@@ -149,7 +149,7 @@ const WhatWeDo = () => {
 							<li>Social Media Posts</li>
 							<li>Ad Content Writing</li>
 						</ul>
-						<Link href="/services/content-writing">
+						<Link legacyBehavior href="/services/content-writing">
 							<a className="link">Learn More</a>
 						</Link>
 					</Card>
@@ -173,7 +173,7 @@ const WhatWeDo = () => {
 							<li>Social Media Videos</li>
 							<li>Testimonials</li>
 						</ul>
-						<Link href="/services/logo-design">
+						<Link legacyBehavior href="/services/logo-design">
 							<a className="link">Learn More</a>
 						</Link>
 					</Card>
