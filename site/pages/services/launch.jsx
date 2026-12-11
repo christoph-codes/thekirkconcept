@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import Page from '../templates/Page';
-import styles from '../styles/WebsiteLaunch.module.scss';
+import Page from '../../templates/Page';
+import styles from '../../styles/WebsiteLaunch.module.scss';
 
 const email = 'hello@thekirkconcept.com';
 const inquiry = `mailto:${email}?subject=${encodeURIComponent(

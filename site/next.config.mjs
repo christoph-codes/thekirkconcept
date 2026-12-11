@@ -17,8 +17,13 @@ export default withMDX({
 	async redirects() {
 		return [
 			{
+				source: '/launch',
+				destination: '/services/launch',
+				permanent: true,
+			},
+			{
 				source: '/services/website-launch',
-				destination: '/launch',
+				destination: '/services/launch',
 				permanent: true,
 			},
 		];

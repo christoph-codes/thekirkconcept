@@ -20,7 +20,7 @@ const Header = ({ props }) => {
 				},
 				{
 					label: 'Launch',
-					href: '/launch',
+					path: '/launch',
 				},
 				{
 					label: 'website development',
@@ -117,7 +117,7 @@ const Header = ({ props }) => {
 													return (
 														<li key={index}>
 															<NavLink
-																href={child.href ?? link.path + child.path}
+																href={link.path + child.path}
 															>
 																{child.label}
 															</NavLink>
@@ -187,7 +187,7 @@ const Header = ({ props }) => {
 													return (
 														<li key={index}>
 															<NavLink
-																href={child.href ?? link.path + child.path}
+																href={link.path + child.path}
 															>
 																{child.label}
 															</NavLink>

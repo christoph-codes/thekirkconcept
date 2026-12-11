@@ -31,7 +31,7 @@ const WebsiteDevelopment = () => {
 			<Section className="text-center">
 				<h2 className="fs-md font-weight-bold">Launching your first website?</h2>
 				<p>Get a custom one-page site built for you with $0 upfront.</p>
-				<Link legacyBehavior href="/launch">
+				<Link legacyBehavior href="/services/launch">
 					<a className="link">Explore Launch</a>
 				</Link>
 			</Section>
