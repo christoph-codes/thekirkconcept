@@ -19,6 +19,10 @@ const Header = ({ props }) => {
 					path: '/branding',
 				},
 				{
+					label: 'TKC Launch',
+					path: '/website-launch',
+				},
+				{
 					label: 'website development',
 					path: '/website-development',
 				},

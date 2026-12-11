@@ -1,0 +1,148 @@
+.page {
+	color: #1a1a1a;
+	background: #fff;
+
+	h1,
+	h2,
+	h3 {
+		font-weight: 800;
+	}
+	h1 {
+		font-size: clamp(2.75rem, 7vw, 5.5rem);
+		line-height: 1;
+		max-width: 13ch;
+	}
+	h2 {
+		font-size: clamp(1.75rem, 4vw, 3rem);
+		margin-bottom: 1.5rem;
+	}
+	h3 {
+		font-size: 1.2rem;
+	}
+	p,
+	li {
+		line-height: 1.65;
+	}
+}
+
+.wrap {
+	width: min(100% - 3rem, 68rem);
+	margin-inline: auto;
+}
+.section,
+.hero {
+	padding-block: clamp(3.25rem, 8vw, 7rem);
+}
+.section,
+.hero[id] {
+	scroll-margin-top: 6rem;
+}
+.hero {
+	background: #181818;
+	color: #fff;
+
+	p {
+		max-width: 58ch;
+		margin-block: 1.5rem;
+	}
+	a:not(.button) {
+		color: #e6fd36;
+	}
+}
+
+.eyebrow {
+	font-size: 0.85rem;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.pricing {
+	display: grid;
+	grid-template-columns: 1.15fr 1fr;
+	gap: clamp(1.5rem, 6vw, 5rem);
+	align-items: center;
+
+	li + li {
+		margin-top: 0.65rem;
+	}
+}
+
+.priceCard {
+	border: 1px solid #b5b5b5;
+	padding: clamp(1.5rem, 4vw, 3rem);
+}
+.price {
+	margin-bottom: 0.5rem;
+
+	strong {
+		font-size: clamp(3rem, 7vw, 5rem);
+		line-height: 1;
+	}
+}
+
+.button {
+	display: inline-block;
+	padding: 0.85rem 1.25rem;
+	background: #e6fd36;
+	color: #181818;
+	font-weight: 800;
+
+	&:hover {
+		color: #181818;
+		background: #f1ff8c;
+	}
+	&:focus-visible {
+		outline: 2px solid currentColor;
+		outline-offset: 4px;
+	}
+}
+
+.note {
+	margin: 1rem 0 0;
+	font-size: 0.9rem;
+	overflow-wrap: anywhere;
+}
+.muted {
+	background: #f4f4f0;
+}
+.steps {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.5rem;
+	padding-left: 1.25rem;
+}
+.textLink {
+	color: #181818;
+	text-decoration: underline;
+}
+.question {
+	border-bottom: 1px solid #c5c5c5;
+	padding-block: 1rem;
+
+	summary {
+		font-weight: 700;
+		cursor: pointer;
+	}
+	p {
+		max-width: 72ch;
+		margin: 0.75rem 0 0;
+	}
+}
+
+@media (max-width: 767px) {
+	.pricing,
+	.steps {
+		grid-template-columns: 1fr;
+	}
+}
+
+.wordmark {
+	font-size: 1.125rem;
+	font-weight: 800;
+	letter-spacing: 0.04em;
+
+	span {
+		color: #e6fd36;
+	}
+}
