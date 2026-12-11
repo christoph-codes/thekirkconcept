@@ -14,4 +14,13 @@ const withMDX = createMDX({
 export default withMDX({
 	pageExtensions: ['js', 'jsx', 'mdx'],
 	eslint: { ignoreDuringBuilds: true },
+	async redirects() {
+		return [
+			{
+				source: '/services/website-launch',
+				destination: '/launch',
+				permanent: true,
+			},
+		];
+	},
 });

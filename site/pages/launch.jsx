@@ -1,10 +1,12 @@
 import Link from 'next/link';
-import Page from '../../templates/Page';
-import styles from '../../styles/WebsiteLaunch.module.scss';
+import Page from '../templates/Page';
+import styles from '../styles/WebsiteLaunch.module.scss';
 
 const email = 'hello@thekirkconcept.com';
-const inquiry = `mailto:${email}?subject=${encodeURIComponent('TKC Launch inquiry')}&body=${encodeURIComponent(
-	'Hi TKC, I’m interested in TKC Launch.\n\nBusiness name:\nWhat we do:\nWhat I want visitors to do:\nMy domain, if I have one:\n',
+const inquiry = `mailto:${email}?subject=${encodeURIComponent(
+	'Launch inquiry'
+)}&body=${encodeURIComponent(
+	'Hi TKC, I’m interested in the Launch service.\n\nBusiness name:\nWhat we do:\nWhat I want visitors to do:\nMy domain, if I have one:\n'
 )}`;
 
 const included = [
@@ -33,7 +35,7 @@ const steps = [
 const questions = [
 	[
 		'Why would I pay for this if I can build a site myself?',
-		'If you have the time and want to build your own site, a website builder can be a good fit. With TKC Launch, you tell us about your business, review the design, and approve it. We handle the layout, setup, domain connection, and hosting.',
+		'If you have the time and want to build your own site, a website builder can be a good fit. With Launch, you tell us about your business, review the design, and approve it. We handle the layout, setup, domain connection, and hosting.',
 	],
 	[
 		'Will it look like a template?',
@@ -65,17 +67,17 @@ const questions = [
 	],
 ];
 
-export default function WebsiteLaunch() {
+export default function Launch() {
 	return (
 		<Page
-			title="TKC Launch | The Kirk Concept"
+			title="Launch | The Kirk Concept"
 			description="Get a custom small business website built and hosted by The Kirk Concept for $49 a month for the first 12 months, with $0 upfront."
 			className={styles.page}
 		>
 			<section className={styles.hero}>
 				<div className={styles.wrap}>
 					<p className={styles.wordmark}>
-						TKC <span>Launch</span>
+						<span>Launch</span>
 					</p>
 					<h1>Your first website. Built for your business.</h1>
 					<p>
@@ -173,8 +175,8 @@ export default function WebsiteLaunch() {
 					<p>
 						Share your business name, what you do, and what the
 						website should help customers do. We’ll reply to confirm
-						whether TKC Launch fits and walk you through the next
-						step. Sending an inquiry is free.
+						whether Launch fits and walk you through the next step.
+						Sending an inquiry is free.
 					</p>
 					<a className={styles.button} href={inquiry}>
 						Email us to get started

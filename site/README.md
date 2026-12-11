@@ -7,7 +7,7 @@ npm ci
 npm run dev
 ```
 
-Open [the local TKC Launch page](http://localhost:3000/services/website-launch).
+Open [the local Launch page](http://localhost:3000/launch).
 The marketing pages and blog run locally without credentials. The site's email
 form API routes require their configured SendGrid API key to send messages.
 

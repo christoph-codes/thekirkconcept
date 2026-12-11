@@ -36,8 +36,8 @@ const WhatWeDo = () => {
 			<Section className="text-center">
 				<h2 className="fs-md font-weight-bold">Launching your first website?</h2>
 				<p>Get a custom one-page site built for you with $0 upfront.</p>
-				<Link legacyBehavior href="/services/website-launch">
-					<a className="link">Explore TKC Launch</a>
+				<Link legacyBehavior href="/launch">
+					<a className="link">Explore Launch</a>
 				</Link>
 			</Section>
 			<SubHero tagline="Dominance comes with strategy, design, then development.">
