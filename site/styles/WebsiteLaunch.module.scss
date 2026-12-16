@@ -5,6 +5,7 @@
 	h1,
 	h2,
 	h3 {
+		color: inherit;
 		font-weight: 800;
 	}
 	h1 {
@@ -19,9 +20,18 @@
 	h3 {
 		font-size: 1.2rem;
 	}
+	p {
+		color: inherit;
+	}
 	p,
 	li {
 		line-height: 1.65;
+	}
+	// The two rings stay visible against both light and dark sections.
+	:is(a, button, summary):focus-visible {
+		outline: 2px solid #181818;
+		outline-offset: 2px;
+		box-shadow: 0 0 0 2px #fff, 0 0 0 6px #fff;
 	}
 }
 
@@ -47,6 +57,7 @@
 	}
 	a:not(.button) {
 		color: #e6fd36;
+		text-decoration: underline;
 	}
 }
 
@@ -85,16 +96,13 @@
 	display: inline-block;
 	padding: 0.85rem 1.25rem;
 	background: #e6fd36;
+	border: 1px solid #181818;
 	color: #181818;
 	font-weight: 800;
 
 	&:hover {
 		color: #181818;
 		background: #f1ff8c;
-	}
-	&:focus-visible {
-		outline: 2px solid currentColor;
-		outline-offset: 4px;
 	}
 }
 
@@ -113,8 +121,11 @@
 	padding-left: 1.25rem;
 }
 .textLink {
-	color: #181818;
-	text-decoration: underline;
+	&,
+	&:hover {
+		color: #181818;
+		text-decoration: underline;
+	}
 }
 .question {
 	border-bottom: 1px solid #c5c5c5;
