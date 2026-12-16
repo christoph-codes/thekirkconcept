@@ -108,26 +108,25 @@ const Header = ({ props }) => {
 								key={index}
 								className="text-white px-5 font-weight-bold"
 							>
-								<NavLink href={link.path}>
-									{link.label}
-									{link.children && (
-										<ul className={styles.dropdown}>
-											{link.children.map(
-												(child, index) => {
-													return (
-														<li key={index}>
-															<NavLink
-																href={link.path + child.path}
-															>
-																{child.label}
-															</NavLink>
-														</li>
-													);
-												}
-											)}
-										</ul>
-									)}
-								</NavLink>
+								<NavLink href={link.path}>{link.label}</NavLink>
+								{link.children && (
+									<ul className={styles.dropdown}>
+										{link.children.map((child, index) => {
+											return (
+												<li key={index}>
+													<NavLink
+														href={
+															link.path +
+															child.path
+														}
+													>
+														{child.label}
+													</NavLink>
+												</li>
+											);
+										})}
+									</ul>
+								)}
 							</li>
 						);
 					})}
@@ -178,31 +177,31 @@ const Header = ({ props }) => {
 					{siteLinks.map((link, index) => {
 						return (
 							<li key={index}>
-								<NavLink href={link.path}>
-									{link.label}
-									{link.children && (
-										<ul className={styles.subLinks}>
-											{link.children.map(
-												(child, index) => {
-													return (
-														<li key={index}>
-															<NavLink
-																href={link.path + child.path}
-															>
-																{child.label}
-															</NavLink>
-														</li>
-													);
-												}
-											)}
-										</ul>
-									)}
-								</NavLink>
+								<NavLink href={link.path}>{link.label}</NavLink>
+								{link.children && (
+									<ul className={styles.subLinks}>
+										{link.children.map((child, index) => {
+											return (
+												<li key={index}>
+													<NavLink
+														href={
+															link.path +
+															child.path
+														}
+													>
+														{child.label}
+													</NavLink>
+												</li>
+											);
+										})}
+									</ul>
+								)}
 							</li>
 						);
 					})}
 					<li>
-						<Link legacyBehavior
+						<Link
+							legacyBehavior
 							onClick={() => setIsNavOpen(!isNavOpen)}
 							href="/get-started"
 						>
