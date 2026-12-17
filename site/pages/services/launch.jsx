@@ -76,18 +76,20 @@ export default function Launch() {
 		>
 			<section className={styles.hero}>
 				<div className={styles.wrap}>
-					<p className={styles.wordmark}>
-						<span>Launch</span>
-					</p>
-					<h1>Your first website. Built for your business.</h1>
-					<p>
-						Give people a place to see what you do and take the next
-						step. We’ll design your site, connect it to your domain,
-						and handle the hosting.
-					</p>
-					<a className={styles.button} href="#pricing">
-						See pricing
-					</a>
+					<div className={styles.heroContent}>
+						<p className={styles.wordmark}>
+							<span>Launch</span>
+						</p>
+						<h1>Your first website. Built for your business.</h1>
+						<p>
+							Give people a place to see what you do and take the
+							next step. We’ll design your site, connect it to
+							your domain, and handle the hosting.
+						</p>
+						<a className={styles.button} href="#pricing">
+							See pricing
+						</a>
+					</div>
 				</div>
 			</section>
 
