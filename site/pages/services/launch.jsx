@@ -88,7 +88,7 @@ export default function Launch() {
 			</section>
 
 			<section
-				className={styles.section}
+				className={`${styles.section} ${styles.muted}`}
 				id="pricing"
 				aria-labelledby="pricing-title"
 			>
@@ -125,7 +125,7 @@ export default function Launch() {
 			</section>
 
 			<section
-				className={`${styles.section} ${styles.muted}`}
+				className={styles.section}
 				aria-labelledby="process-title"
 			>
 				<div className={styles.wrap}>
@@ -147,7 +147,7 @@ export default function Launch() {
 			</section>
 
 			<section
-				className={styles.section}
+				className={`${styles.section} ${styles.muted}`}
 				aria-labelledby="questions-title"
 			>
 				<div className={styles.wrap}>
@@ -162,7 +162,7 @@ export default function Launch() {
 			</section>
 
 			<section
-				className={`${styles.section} ${styles.muted}`}
+				className={styles.section}
 				id="start"
 				aria-labelledby="start-title"
 			>
