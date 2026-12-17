@@ -1,0 +1,91 @@
+@import '../../styles/variables';
+
+.panel {
+	display: grid;
+	grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+	align-items: center;
+	gap: clamp(1.5rem, 4vw, 4rem);
+	padding: clamp(1.5rem, 5vw, 4.5rem);
+	border-radius: 1.5rem;
+	background: #181818;
+	color: $white;
+}
+
+.copy {
+	p,
+	h2 {
+		color: inherit;
+	}
+
+	h2 {
+		font-size: clamp(2rem, 4.5vw, 4rem);
+		line-height: 1.06;
+		margin-bottom: 1rem;
+	}
+
+	.label {
+		color: $primary;
+		font-weight: 700;
+		margin-bottom: 0.75rem;
+	}
+}
+
+.cta {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.75rem;
+	padding: 0.75rem 1.25rem;
+	border: 1px solid $primary;
+	border-radius: 100px;
+	color: $primary;
+	font-weight: 700;
+
+	&:hover {
+		background: $primary;
+		color: #181818;
+		text-decoration: none;
+	}
+
+	&:focus-visible {
+		outline: 2px solid $white;
+		outline-offset: 4px;
+	}
+}
+
+.offer {
+	background: $primary;
+	color: #181818;
+	border-radius: 1rem;
+	padding: clamp(1.5rem, 3vw, 3rem);
+
+	p {
+		color: inherit;
+		margin-bottom: 0;
+	}
+}
+
+.upfront {
+	font-weight: 700;
+}
+
+.price {
+	line-height: 1.1;
+
+	strong {
+		font-size: clamp(3.5rem, 7vw, 6.5rem);
+		letter-spacing: -0.055em;
+	}
+}
+
+.offer .terms {
+	border-top: 1px solid #181818;
+	margin-top: 1.25rem;
+	padding-top: 1rem;
+	line-height: 1.45;
+}
+
+@media (max-width: 767px) {
+	.panel {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

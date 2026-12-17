@@ -1,8 +1,8 @@
-import Link from 'next/link';
 import Head from 'next/head';
 import { Row, Col } from 'react-bootstrap';
 import { Tilt } from 'react-tilt';
 import Section from '../../components/Section';
+import LaunchCallout from '../../components/LaunchCallout/LaunchCallout';
 import SubHero from '../../components/SubHero';
 import Page from '../../templates/Page';
 import WordRiver from '../../components/WordRiver';
@@ -28,13 +28,7 @@ const WebsiteDevelopment = () => {
 					custom website development & maintenance
 				</p>
 			</Section>
-			<Section className="text-center">
-				<h2 className="fs-md font-weight-bold">Launching your first website?</h2>
-				<p>Get a custom one-page site built for you with $0 upfront.</p>
-				<Link legacyBehavior href="/services/launch">
-					<a className="link">Explore Launch</a>
-				</Link>
-			</Section>
+			<LaunchCallout />
 			<SubHero tagline="Custom Website Design & Development For Your Business">
 				<Col as={Tilt} options={{ max: 15, scale: 1.05 }} sm={6}>
 					<Card>
