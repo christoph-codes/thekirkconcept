@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import Input, { Dropdown, TextArea } from '../Input';
 import { launchFields } from '../../utilities/launchFields';
 import styles from '../../styles/WebsiteLaunch.module.scss';
 
@@ -32,11 +33,11 @@ export default function LaunchForm() {
 		<>
 			{status === 'success' && (
 				<p role="status">
-					Thanks! We received your Launch inquiry and will follow up by email.
+					Thanks! We received your Launch inquiry and will follow up
+					by email.
 				</p>
 			)}
 			<form
-				className={styles.intake}
 				onSubmit={submit}
 				hidden={status === 'success'}
 				aria-busy={status === 'pending'}
@@ -44,32 +45,47 @@ export default function LaunchForm() {
 				<p>Fields marked optional can be left blank.</p>
 				<div className={styles.intakeGrid}>
 					{launchFields.map(
-						({ label, name, multiline, options, ...attributes }) => {
-							const input = { ...attributes, name, className: 'form-control' };
+						({
+							label,
+							name,
+							multiline,
+							options,
+							...attributes
+						}) => {
+							const field = {
+								...attributes,
+								id: name,
+								name,
+								label: attributes.required
+									? label
+									: label + ' (optional)',
+							};
 							return (
-								<label
+								<div
 									key={name}
-									className={multiline ? styles.intakeWide : undefined}
+									className={
+										multiline
+											? styles.intakeWide
+											: undefined
+									}
 								>
-									<span>
-										{label}
-										{!attributes.required && ' (optional)'}
-									</span>
 									{options ? (
-										<select {...input} defaultValue="">
+										<Dropdown {...field} defaultValue="">
 											<option value="" disabled>
 												Select an option
 											</option>
 											{options.map((option) => (
-												<option key={option}>{option}</option>
+												<option key={option}>
+													{option}
+												</option>
 											))}
-										</select>
+										</Dropdown>
 									) : multiline ? (
-										<textarea {...input} rows={3} />
+										<TextArea {...field} rows={3} />
 									) : (
-										<input {...input} />
+										<Input {...field} />
 									)}
-								</label>
+								</div>
 							);
 						}
 					)}
@@ -78,8 +94,8 @@ export default function LaunchForm() {
 					<input name="fax" tabIndex={-1} autoComplete="off" />
 				</div>
 				<p>
-					Please leave passwords, payment details, and account credentials out
-					of this form.
+					Please leave passwords, payment details, and account
+					credentials out of this form.
 				</p>
 				<button
 					type="submit"
@@ -90,8 +106,8 @@ export default function LaunchForm() {
 				</button>
 				{status === 'error' && (
 					<p role="alert">
-						We couldn’t send your inquiry. Your details are still here. Please
-						try again.
+						We couldn’t send your inquiry. Your details are still
+						here. Please try again.
 					</p>
 				)}
 			</form>
