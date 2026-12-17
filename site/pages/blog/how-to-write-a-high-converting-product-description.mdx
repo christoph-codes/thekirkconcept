@@ -1,10 +1,16 @@
 ---
-    layout: 'Post/index'
     title: 'How To Write A Converting Product Description'
     description: 'Converting Product descriptions are one of the most important aspects of an eCommerce converting product page.'
     image: '/images/high-converting-product-description.jpg'
     date: '2020-03-06'
 ---
+
+import Post from '../../templates/Post';
+
+export default function Layout({ children }) {
+  return <Post frontMatter={frontMatter}>{children}</Post>;
+}
+
 
 You should not take product descriptions lightly for a number of reasons. They help with website product page SEO, clarity, and readability. All factors that will convince your audience into making a purchase on your site! Take a look at these six points to piecing together the highest converting product description.
 

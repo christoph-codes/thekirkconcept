@@ -1,12 +1,17 @@
 ---
-    layout: 'Post/index'
     title: 'Staffed – Startup Weekend Las Vegas'
     description: 'A startup created in a single weekend at Startup Weekend Las Vegas, and man was it fun!>'
     image: '/images/staffed-startup-weekend.png'
     date: '2018-11-22'
 ---
 
-import Link from 'next/link';
+import Post from '../../templates/Post';
+
+export default function Layout({ children }) {
+  return <Post frontMatter={frontMatter}>{children}</Post>;
+}
+
+
 
 ** If you are not familiar with Startup Weekend, Here is the premise **
 

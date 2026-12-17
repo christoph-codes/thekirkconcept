@@ -18,7 +18,7 @@ const DominanceContact = (props) => {
 				interested in any of our services and want to see how we can
 				work together, fill out our questionnaire and let's get started!`}
 			</p>
-			<Link href="/get-started">
+			<Link legacyBehavior href="/get-started">
 				<a>
 					<Button variant="secondary" className="mt-20">
 						get started

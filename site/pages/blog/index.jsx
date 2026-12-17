@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { promises as fs } from 'fs';
 import path from 'path';
 import grayMatter from 'gray-matter';
-import Tilt from 'react-tilt';
+import { Tilt } from 'react-tilt';
 import { Col } from 'react-bootstrap';
 import Section from '../../components/Section';
 import SubHero from '../../components/SubHero';
@@ -42,7 +42,7 @@ const Blog = ({ posts }) => {
 							key={post.path}
 							className="mb-32 cursor-pointer"
 						>
-							<Link href={post.path}>
+							<Link legacyBehavior href={post.path}>
 								<a>
 									<Card className="h-100">
 										<img
@@ -56,11 +56,9 @@ const Blog = ({ posts }) => {
 										<h3 className="fs-sm font-weight-bold text-gray-dark">
 											{post.title}
 										</h3>
-										<Link href={post.path}>
-											<a className="text-gray-dark justify-self-end primary-underline mt-auto">
-												Read Now!
-											</a>
-										</Link>
+										<span className="text-gray-dark justify-self-end primary-underline mt-auto">
+											Read Now!
+										</span>
 									</Card>
 								</a>
 							</Link>

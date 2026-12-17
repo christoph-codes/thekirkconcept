@@ -1,11 +1,17 @@
 ---
 slug: '/children-mapping'
-layout: 'Post/index'
 title: 'Mapping through the children of a React Component'
 description: 'The brilliant idea of mapping through children came about when creating compound components.'
 image: '/images/children-mapping.png'
 date: '2021-04-27'
 ---
+
+import Post from '../../templates/Post';
+
+export default function Layout({ children }) {
+  return <Post frontMatter={frontMatter}>{children}</Post>;
+}
+
 
 Made a discovery today and I just thought I'd share. This may or may not be a legendary breakthrough for some of you but it was for me. This post should be pretty short.
 

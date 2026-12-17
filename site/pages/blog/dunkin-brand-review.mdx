@@ -1,10 +1,16 @@
 ---
-    layout: 'Post/index'
     title: 'Dunkin’s New Brand Review'
     description: 'Thoughts and analysis of Dunkin’s New Brand!'
     image: '/images/dunkin-review.jpg'
     date: '2019-01-14'
 ---
+
+import Post from '../../templates/Post';
+
+export default function Layout({ children }) {
+  return <Post frontMatter={frontMatter}>{children}</Post>;
+}
+
 
 So before we start, Dunkin’s new brand is dominant and well worth the rebrand!
 

@@ -1,11 +1,17 @@
 ---
     slug: '/first-post'
-    layout: 'Post/index'
     title: 'NextJs & Markdown'
     description: 'Taking my first stab at NextJs and Markdown!'
     image: '/images/first-blog-keyboard.jpg'
     date: '2020-04-17'
 ---
+
+import Post from '../../templates/Post';
+
+export default function Layout({ children }) {
+  return <Post frontMatter={frontMatter}>{children}</Post>;
+}
+
 
 So... this is my first attempt at creating a blog with NextJs and using Markdown. I'm so used to creating a blog with Wordpress but as wordpress continues to bloat the internet with its massive infrastructure my goal is to simply reduce.
 

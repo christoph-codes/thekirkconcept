@@ -25,6 +25,7 @@ const GetStarted = () => {
 
 	const submitGetStarted = (e) => {
 		e.preventDefault();
+		if (upgrade === 'Launch') return;
 		if (fname && lname && email && upgrade && budget) {
 			axios
 				.post('/api/get-started', {
@@ -46,8 +47,8 @@ const GetStarted = () => {
 						setSuccessfulSubmission(true);
 						return (
 							<h1>
-								Thank you for inquiring. Someone from our team
-								will be reaching out to you shortly!
+								Thank you for inquiring. Someone from our team will be reaching
+								out to you shortly!
 							</h1>
 						);
 					} else {
@@ -75,8 +76,8 @@ const GetStarted = () => {
 					get started<span className="text-primary">.</span>
 				</h1>
 				<p className="fs-md font-weight-bold text-white-50 mb-20">
-					We love working with businesses that have been validated and
-					are serious about making a statement in their industry
+					We love working with businesses that have been validated and are
+					serious about making a statement in their industry
 				</p>
 			</Section>
 			<SubHero tagline="get started on the path for brand dominance.">
@@ -88,17 +89,15 @@ const GetStarted = () => {
 									Let’s see how serious you are
 								</h3>
 								<p>
-									Please fill out the form below and a team
-									member will reach out to you via email!
+									Please fill out the form below and a team member will reach
+									out to you via email!
 								</p>
 								<form onSubmit={submitGetStarted}>
 									<Row>
 										<Col>
 											<Input
 												type="text"
-												onChange={(e) =>
-													setFname(e.target.value)
-												}
+												onChange={(e) => setFname(e.target.value)}
 												label="First Name"
 												placeholder="Christoph"
 												id="fname"
@@ -110,9 +109,7 @@ const GetStarted = () => {
 											<Input
 												as={Input}
 												type="text"
-												onChange={(e) =>
-													setLname(e.target.value)
-												}
+												onChange={(e) => setLname(e.target.value)}
 												label="Last Name"
 												placeholder="Jones"
 												id="lname"
@@ -123,9 +120,7 @@ const GetStarted = () => {
 									</Row>
 									<Input
 										type="website"
-										onChange={(e) =>
-											setWebsite(e.target.value)
-										}
+										onChange={(e) => setWebsite(e.target.value)}
 										label="Website"
 										placeholder="https://christophk.com"
 										id="website"
@@ -133,9 +128,7 @@ const GetStarted = () => {
 									/>
 									<Input
 										type="text"
-										onChange={(e) =>
-											setEmail(e.target.value)
-										}
+										onChange={(e) => setEmail(e.target.value)}
 										label="Email"
 										placeholder="hello@thekirkconcept.com"
 										id="email"
@@ -144,9 +137,7 @@ const GetStarted = () => {
 									/>
 									<Input
 										type="text"
-										onChange={(e) =>
-											setPhone(e.target.value)
-										}
+										onChange={(e) => setPhone(e.target.value)}
 										label="Phone Number"
 										placeholder="(702)336-0322"
 										id="phone"
@@ -154,9 +145,7 @@ const GetStarted = () => {
 									/>
 									<Dropdown
 										type="text"
-										onChange={(e) =>
-											setUpgrade(e.target.value)
-										}
+										onChange={(e) => setUpgrade(e.target.value)}
 										label="What area would you like to upgrade?"
 										placeholder="Please Choose"
 										id="upgrade"
@@ -166,73 +155,62 @@ const GetStarted = () => {
 										<option disabled value="Please Choose">
 											Please Choose
 										</option>
-										<option value="Branding">
-											Branding
-										</option>
+										<option value="Branding">Branding</option>
+										<option value="Launch">Launch</option>
 										<option value="Website Development">
 											Website Development
 										</option>
 										<option value="Software Development">
 											Software Development
 										</option>
-										<option value="Logo Design">
-											Logo Design
-										</option>
-										<option value="Consulting">
-											Consulting
-										</option>
-										<option value="Content Writing">
-											Content Writing
-										</option>
+										<option value="Logo Design">Logo Design</option>
+										<option value="Consulting">Consulting</option>
+										<option value="Content Writing">Content Writing</option>
 									</Dropdown>
-									<Dropdown
-										type="text"
-										onChange={(e) =>
-											setBudget(e.target.value)
-										}
-										label="What is your budget?"
-										placeholder="Please Choose"
-										id="budget"
-										value={budget}
-										required
-									>
-										<option disabled value="Please Choose">
-											Please Choose
-										</option>
-										<option value="$10k">{`$10k`}</option>
-										<option value="$10k - $25k">{`$10k - $25k`}</option>
-										<option value="$25k - $50k">{`$25k - $50k`}</option>
-										<option value="$50 - $100k">
-											{`$50k - $100k`}
-										</option>
-									</Dropdown>
-									<TextArea
-										type="text"
-										onChange={(e) =>
-											setAdditionalComments(
-												e.target.value
-											)
-										}
-										label="Additional Comments"
-										placeholder="If there are any additional details you would like to include, this is the place for it!"
-										id="additionalComments"
-										value={additionalComments}
-									/>
-									<Button
-										className="w-100"
-										variant="primary"
-										type="submit"
-									>
-										Submit
-									</Button>
-									<small className="d-block mt-20">
-										By submitting this form you are agreeing
-										to someone from our team reaching out to
-										you to answer questions and/or conduct
-										business. We have to keep this info on
-										file so we know who to respond to! Thank
-										you in advance.
-									</small>
+									{upgrade === 'Launch' ? (
+										<p className="mt-20">
+											Continue to the{' '}
+											<Link href="/services/launch#start">Launch form</Link> to
+											share your website goals.
+										</p>
+									) : (
+										<>
+											<Dropdown
+												type="text"
+												onChange={(e) => setBudget(e.target.value)}
+												label="What is your budget?"
+												placeholder="Please Choose"
+												id="budget"
+												value={budget}
+												required
+											>
+												<option disabled value="Please Choose">
+													Please Choose
+												</option>
+												<option value="$10k">{`$10k`}</option>
+												<option value="$10k - $25k">{`$10k - $25k`}</option>
+												<option value="$25k - $50k">{`$25k - $50k`}</option>
+												<option value="$50 - $100k">{`$50k - $100k`}</option>
+											</Dropdown>
+											<TextArea
+												type="text"
+												onChange={(e) => setAdditionalComments(e.target.value)}
+												label="Additional Comments"
+												placeholder="If there are any additional details you would like to include, this is the place for it!"
+												id="additionalComments"
+												value={additionalComments}
+											/>
+											<Button className="w-100" variant="primary" type="submit">
+												Submit
+											</Button>
+											<small className="d-block mt-20">
+												By submitting this form you are agreeing to someone from
+												our team reaching out to you to answer questions and/or
+												conduct business. We have to keep this info on file so
+												we know who to respond to! Thank you in advance.
+											</small>
+										</>
+									)}
 								</form>
 							</>
 						) : (
@@ -243,12 +221,10 @@ const GetStarted = () => {
 									alt="Thank you for your submission"
 								/>
 								<h4 className="mt-24">
-									You are awesome! We will get in touch with
-									you shortly. In the meantime, check out our{' '}
-									<Link href="/case-study">
-										<a className="text-gray text-underline">
-											case studies!
-										</a>
+									You are awesome! We will get in touch with you shortly. In the
+									meantime, check out our{' '}
+									<Link legacyBehavior href="/case-study">
+										<a className="text-gray text-underline">case studies!</a>
 									</Link>
 								</h4>
 							</div>

@@ -3,6 +3,10 @@
 @import './_variables';
 html {
 	font-size: 14px;
+
+	@media (prefers-reduced-motion: no-preference) {
+		scroll-behavior: smooth;
+	}
 }
 * {
 	font-family: 'Heebo', sans-serif;

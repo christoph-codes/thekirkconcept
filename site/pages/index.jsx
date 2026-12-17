@@ -1,7 +1,7 @@
 import Head from 'next/head';
 import Link from 'next/link';
 import { Row, Col } from 'react-bootstrap';
-import Tilt from 'react-tilt';
+import { Tilt } from 'react-tilt';
 import Button from '../components/Button/Button';
 import Section from '../components/Section';
 import SubHero from '../components/SubHero';
@@ -34,7 +34,7 @@ const Home = () => {
 					branding. web development.{' '}
 					<span className="text-primary">app development.</span>
 				</p>
-				<Link href="/get-started">
+				<Link legacyBehavior href="/get-started">
 					<Button variant="primary" className="inline-block">
 						get started
 					</Button>
@@ -51,7 +51,7 @@ const Home = () => {
 							representing a unique and effective brand for your
 							business.
 						</p>
-						<Link href="/services/branding">
+						<Link legacyBehavior href="/services/branding">
 							<a className="link">Learn More</a>
 						</Link>
 					</Card>
@@ -66,7 +66,7 @@ const Home = () => {
 							showcase your brand with this forever growing trend
 							of the internet.
 						</p>
-						<Link href="/services/website-development">
+						<Link legacyBehavior href="/services/website-development">
 							<a className="link">Learn More</a>
 						</Link>
 					</Card>
@@ -81,7 +81,7 @@ const Home = () => {
 							showcase your brand with this forever growing trend
 							of the internet.
 						</p>
-						<Link href="/services/software-development">
+						<Link legacyBehavior href="/services/software-development">
 							<a className="link">Learn More</a>
 						</Link>
 					</Card>

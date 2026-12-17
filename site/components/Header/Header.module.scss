@@ -14,34 +14,11 @@
 			color: $white;
 			a {
 				color: white;
-				.dropdown {
-					display: none;
-					transition: 0.3;
-				}
 				&:hover {
 					text-decoration: underline;
 					text-decoration-color: $primary;
 					text-decoration-thickness: 3px;
 					text-underline-offset: 0.25rem;
-					.dropdown {
-						display: block;
-						position: absolute;
-						padding: 16px;
-						background: rgba(0, 0, 0, 0.7);
-						backdrop-filter: blur(1.5rem);
-						border-top: solid 3px $primary;
-						li {
-							margin: 0;
-							padding: 8px 0;
-							a {
-								color: $primary !important;
-								transition: 0.3s;
-								&:hover {
-									color: white !important;
-								}
-							}
-						}
-					}
 				}
 				&.active {
 					text-decoration: underline;
@@ -54,6 +31,30 @@
 						text-decoration: none !important;
 					}
 				}
+			}
+			> .dropdown {
+				display: none;
+				position: absolute;
+				padding: 16px;
+				background: rgba(0, 0, 0, 0.7);
+				backdrop-filter: blur(1.5rem);
+				border-top: solid 3px $primary;
+
+				li {
+					margin: 0;
+					padding: 8px 0;
+
+					a {
+						color: $primary;
+						&:hover {
+							color: $white;
+						}
+					}
+				}
+			}
+			&:hover > .dropdown,
+			&:focus-within > .dropdown {
+				display: block;
 			}
 		}
 	}
@@ -84,15 +85,15 @@
 				&:hover {
 					text-decoration: none;
 				}
-				ul {
-					padding-left: 32px;
-					li {
-						padding: 16px 0 0;
-						a {
-							font-weight: normal !important;
-							font-size: 16px;
-							color: $primary !important;
-						}
+			}
+			> .subLinks {
+				padding-left: 32px;
+				li {
+					padding: 16px 0 0;
+					a {
+						font-weight: normal;
+						font-size: 16px;
+						color: $primary !important;
 					}
 				}
 			}
@@ -101,7 +102,7 @@
 				display: block;
 				width: 100%;
 				font-weight: bold;
-				margin-top: 1rem;;
+				margin-top: 1rem;
 			}
 		}
 	}

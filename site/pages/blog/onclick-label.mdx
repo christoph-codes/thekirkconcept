@@ -1,10 +1,16 @@
 ---
-    layout: 'Post/index'
     title: 'onClick event fires the input twice'
     description: 'onClick event listener is firing my functino twice, but WHY?!'
     image: '/images/onclick-label.png'
     date: '2021-05-22'
 ---
+
+import Post from '../../templates/Post';
+
+export default function Layout({ children }) {
+  return <Post frontMatter={frontMatter}>{children}</Post>;
+}
+
 
 This week was a great week development wise but I came across an extremely interesting bug that I could not solve for the life of me. I will break down the scenario shortly but just know the solve for it is way too simple.
 

@@ -21,32 +21,32 @@ const Footer = (props) => {
 				xs={12}
 				className="text-center text-md-left mb-16 mb-md-0"
 			>
-				<Link href="https://facebook.com/thekirkconcept">
+				<Link legacyBehavior href="https://facebook.com/thekirkconcept">
 					<a target="_blank" className="mr-10">
 						<FaFacebook color="#454545" size={18} />
 					</a>
 				</Link>
-				<Link href="https://twitter.com/thekirkconcept">
+				<Link legacyBehavior href="https://twitter.com/thekirkconcept">
 					<a target="_blank" className="mr-10">
 						<FaTwitter color="#454545" size={18} />
 					</a>
 				</Link>
-				<Link href="https://instagram.com/thekirkconcept">
+				<Link legacyBehavior href="https://instagram.com/thekirkconcept">
 					<a target="_blank" className="mr-10">
 						<FaInstagram color="#454545" size={18} />
 					</a>
 				</Link>
-				<Link href="https://medium.com/thekirkconcept">
+				<Link legacyBehavior href="https://medium.com/thekirkconcept">
 					<a target="_blank" className="mr-10">
 						<FaMedium color="#454545" size={18} />
 					</a>
 				</Link>
-				<Link href="https://youtube.com/thekirkconcept">
+				<Link legacyBehavior href="https://youtube.com/thekirkconcept">
 					<a target="_blank" className="mr-10">
 						<FaYoutube color="#454545" size={18} />
 					</a>
 				</Link>
-				<Link href="https://linkedin.com/thekirkconcept">
+				<Link legacyBehavior href="https://linkedin.com/thekirkconcept">
 					<a target="_blank" className="mr-10">
 						<FaLinkedin color="#454545" size={18} />
 					</a>

@@ -1,10 +1,16 @@
 ---
-    layout: 'Post/index'
     title: 'Brownland Properties logo rebrand for a real estate agency'
     description: 'A logo rebrand for Brownland Properties, a real estate agency.'
     image: '/images/brownland-logo.jpg'
     date: '2018-11-23'
 ---
+
+import Post from '../../templates/Post';
+
+export default function Layout({ children }) {
+  return <Post frontMatter={frontMatter}>{children}</Post>;
+}
+
 
 ## The Brief/Request
 
