@@ -22,7 +22,7 @@ export default function LaunchCallout() {
 				<div className={styles.offer}>
 					<p className={styles.upfront}>$0 upfront</p>
 					<p className={styles.price}>
-						<strong>$73.50</strong> / month
+						<strong>$75</strong> / month
 					</p>
 					<p className={styles.terms}>
 						12 payments starting at launch.
