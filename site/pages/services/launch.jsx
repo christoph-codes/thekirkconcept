@@ -57,7 +57,7 @@ const questions = [
 	],
 	[
 		'What am I committing to?',
-		'You’ll pay $49 a month for the first 12 months, starting at launch. That’s $588 total. Managed hosting then continues at $29 per month on a month-to-month basis. We’ll share the agreement, including cancellation and handoff terms, before you commit.',
+		'You’ll pay $75 a month for the first 12 months, starting at launch. That’s $900 total. Managed hosting then continues at $29 per month on a month-to-month basis. We’ll share the agreement, including cancellation and handoff terms, before you commit.',
 	],
 ];
 
@@ -65,7 +65,7 @@ export default function Launch() {
 	return (
 		<Page
 			title="Launch | The Kirk Concept"
-			description="Get a custom small business website built and hosted by The Kirk Concept for $49 a month for the first 12 months, with $0 upfront."
+			description="Get a custom small business website built and hosted by The Kirk Concept for $75 a month for the first 12 months, with $0 upfront."
 			className={styles.page}
 		>
 			<section className={styles.hero}>
@@ -106,11 +106,11 @@ export default function Launch() {
 							Custom one-page website
 						</p>
 						<p className={styles.price}>
-							<strong>$49</strong> / month
+							<strong>$75</strong> / month
 						</p>
 						<p>
 							<strong>$0 upfront.</strong> 12 monthly payments
-							starting at launch ($588 total). Then $29/month for
+							starting at launch ($900 total). Then $29/month for
 							managed hosting.
 						</p>
 						<a className={styles.button} href="#start">

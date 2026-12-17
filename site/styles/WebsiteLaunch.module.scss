@@ -143,6 +143,11 @@
 }
 
 @media (max-width: 767px) {
+	.hero {
+		// Leave room for the absolutely positioned header and its logo.
+		padding-block-start: 7rem;
+	}
+
 	.heroContent {
 		width: 100%;
 	}
