@@ -1,13 +1,7 @@
 import Link from 'next/link';
+import LaunchForm from '../../components/LaunchForm/LaunchForm';
 import Page from '../../templates/Page';
 import styles from '../../styles/WebsiteLaunch.module.scss';
-
-const email = 'hello@thekirkconcept.com';
-const inquiry = `mailto:${email}?subject=${encodeURIComponent(
-	'Launch inquiry'
-)}&body=${encodeURIComponent(
-	'Hi TKC, I’m interested in the Launch service.\n\nBusiness name:\nWhat we do:\nWhat I want visitors to do:\nMy domain, if I have one:\n'
-)}`;
 
 const included = [
 	'One custom page designed around your business and built for mobile',
@@ -82,9 +76,9 @@ export default function Launch() {
 						</p>
 						<h1>Your first website. Built for your business.</h1>
 						<p>
-							Give people a place to see what you do and take the
-							next step. We’ll design your site, connect it to
-							your domain, and handle the hosting.
+							Give people a place to see what you do and take the next step.
+							We’ll design your site, connect it to your domain, and handle the
+							hosting.
 						</p>
 						<a className={styles.button} href="#pricing">
 							See pricing
@@ -108,23 +102,20 @@ export default function Launch() {
 						</ul>
 					</div>
 					<div className={styles.priceCard}>
-						<p className={styles.eyebrow}>
-							Custom one-page website
-						</p>
+						<p className={styles.eyebrow}>Custom one-page website</p>
 						<p className={styles.price}>
 							<strong>$49</strong> / month
 						</p>
 						<p>
-							<strong>$0 upfront.</strong> 12 monthly payments
-							starting at launch ($588 total). Then $29/month for
-							managed hosting.
+							<strong>$0 upfront.</strong> 12 monthly payments starting at
+							launch ($588 total). Then $29/month for managed hosting.
 						</p>
 						<a className={styles.button} href="#start">
 							Start my website
 						</a>
 						<p className={styles.note}>
-							Domain registration and renewal are paid separately.
-							Additional work is quoted for your approval.
+							Domain registration and renewal are paid separately. Additional
+							work is quoted for your approval.
 						</p>
 					</div>
 				</div>
@@ -145,17 +136,12 @@ export default function Launch() {
 						))}
 					</ol>
 					<Link legacyBehavior href="/services/website-development">
-						<a className={styles.textLink}>
-							See examples of our website work
-						</a>
+						<a className={styles.textLink}>See examples of our website work</a>
 					</Link>
 				</div>
 			</section>
 
-			<section
-				className={styles.section}
-				aria-labelledby="questions-title"
-			>
+			<section className={styles.section} aria-labelledby="questions-title">
 				<div className={styles.wrap}>
 					<h2 id="questions-title">Questions before you start</h2>
 					{questions.map(([question, answer]) => (
@@ -168,25 +154,18 @@ export default function Launch() {
 			</section>
 
 			<section
-				className={styles.hero}
+				className={`${styles.section} ${styles.muted}`}
 				id="start"
 				aria-labelledby="start-title"
 			>
 				<div className={styles.wrap}>
 					<h2 id="start-title">Tell us what you’re building.</h2>
 					<p>
-						Share your business name, what you do, and what the
-						website should help customers do. We’ll reply to confirm
-						whether Launch fits and walk you through the next step.
-						Sending an inquiry is free.
+						Share your business name, what you do, and what the website should
+						help customers do. We’ll reply to confirm whether Launch fits and
+						walk you through the next step. Sending an inquiry is free.
 					</p>
-					<a className={styles.button} href={inquiry}>
-						Email us to get started
-					</a>
-					<p className={styles.note}>
-						You can also write directly to{' '}
-						<a href={`mailto:${email}`}>{email}</a>.
-					</p>
+					<LaunchForm />
 				</div>
 			</section>
 		</Page>

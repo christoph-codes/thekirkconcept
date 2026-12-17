@@ -27,7 +27,7 @@
 		line-height: 1.65;
 	}
 	// The two rings stay visible against both light and dark sections.
-	:is(a, button, summary):focus-visible {
+	:is(a, button, summary, input, select, textarea):focus-visible {
 		outline: 2px solid #181818;
 		outline-offset: 2px;
 		box-shadow: 0 0 0 2px #fff, 0 0 0 6px #fff;
@@ -42,8 +42,7 @@
 .hero {
 	padding-block: clamp(3.25rem, 8vw, 7rem);
 }
-.section,
-.hero[id] {
+.section {
 	scroll-margin-top: 6rem;
 }
 .hero {
@@ -57,10 +56,6 @@
 		color: #e6fd36;
 		text-decoration: underline;
 	}
-}
-
-.hero[id] p {
-	max-width: 58ch;
 }
 
 .heroContent {
@@ -165,5 +160,35 @@
 
 	span {
 		color: #e6fd36;
+	}
+}
+
+.intake {
+	max-width: 52rem;
+}
+
+.intakeGrid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem 1.5rem;
+
+	label {
+		margin: 0;
+	}
+
+	span {
+		display: block;
+		margin-bottom: 0.35rem;
+		font-weight: 700;
+	}
+}
+
+.intakeWide {
+	grid-column: 1 / -1;
+}
+
+@media (max-width: 575px) {
+	.intakeGrid {
+		grid-template-columns: minmax(0, 1fr);
 	}
 }
