@@ -34,7 +34,6 @@ const WhatWeDo = () => {
 					development
 				</p>
 			</Section>
-			<LaunchCallout />
 			<SubHero tagline="Dominance comes with strategy, design, then development.">
 				<Col md={4} as={Tilt} options={{ max: 15, scale: 1.05 }}>
 					<Card>
@@ -215,6 +214,7 @@ const WhatWeDo = () => {
 			</SubHero>
 
 			<DominanceContact />
+			<LaunchCallout />
 		</Page>
 	);
 };
