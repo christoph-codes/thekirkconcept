@@ -15,9 +15,10 @@ const Page = ({
 	className,
 }) => {
 	const router = useRouter();
-	const domain = 'https://thekirkconcept.com';
+	const domain = 'https://www.thekirkconcept.com';
 	const url = router && router.asPath ? router.asPath : undefined;
 	const canonical = url && url === '/' ? domain : domain + url;
+	const absoluteImage = image.startsWith('http') ? image : domain + image;
 	return (
 		<>
 			<Head>
@@ -75,7 +76,9 @@ const Page = ({
 					content='t28Kl2fGmZjIEgh6q3mGsf-7gGb8115VMQm1qbMMIKc'
 					name='google-site-verification'
 				/> */}
-				<meta content={image} property="og:image" />
+				<meta content={absoluteImage} property="og:image" />
+				<meta content="1200" property="og:image:width" />
+				<meta content="630" property="og:image:height" />
 				<meta content={description} property="og:image:alt" />
 
 				{date && (
@@ -90,6 +93,9 @@ const Page = ({
 				<meta content="summary_large_image" name="twitter:card" />
 				<meta content="@thekirkconcept" name="twitter:site" />
 				<meta content="@thekirkconcept" name="twitter:creator" />
+				<meta content={title} name="twitter:title" />
+				<meta content={description} name="twitter:description" />
+				<meta content={absoluteImage} name="twitter:image" />
 			</Head>
 			<div className={`Page ${className}`}>
 				<Header />
